@@ -7,7 +7,7 @@
 
 ### 🚀 Tentang Saya
 - 💻 **Bahasa Utama saat ini:** Python
-- 📚 **Sedang Mempelajari:** Rekursi, Pengurutan Data (Quick Sort, Merge Sort), dan Konsep OOP (Object-Oriented Programming).
+- 📚 **Sedang Mempelajari:** Rekursi, Pengurutan Data (Quick Sort, Merge Sort), dan Konsep OOP (Object-Oriented Programming), serta memperdalam ilmu teknik ethical hacking.
 - 🎯 **Target:** Membangun proyek-proyek Python sederhana dan memahami dasar-dasar pemrosesan data.
 - 💬 **Tanya saya tentang:** Latihan logika Python, soal-soal latihan dasar, atau diskusi tugas perkuliahan/sekolah.
 
@@ -24,7 +24,7 @@
 
 ### 📂 Proyek & Latihan Python
 Beberapa repositori latihan yang sedang saya kerjakan:
-* **[learn-python](git@gitlab.com:lintangwisesa26/python-itstep-jakarta-2026-b63.git)]:** Koleksi implementasi algoritma dasar seperti Quick Sort, Binary Search, dan manipulasi *array*.
-* **[Website-KOKOWA](https://github.com/Lubdaonly/KOKOWA-choco.git)](./):** Proyek kecil build website Chocolate Store (Kalkulator, Game Tebak Angka, Aplikasi Kasir Sederhana).
+* **[learn-python](https://github.com/Lubdaonly/learn-python.git)]:** Koleksi implementasi algoritma dasar seperti Quick Sort, Binary Search, dan manipulasi *array*.
+* **[Website-KOKOWA](https://github.com/Lubdaonly/KOKOWA-choco.git)]:** Proyek kecil build website Chocolate Store (Website sederhana yg mendisplay produk, interaktif, dan dalam tahap pengembangan).
 
 ---
