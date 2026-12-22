@@ -24,7 +24,7 @@
 
 ### 📂 Proyek & Latihan Python
 Beberapa repositori latihan yang sedang saya kerjakan:
-* **[Latihan-Algoritma-Python](./):** Koleksi implementasi algoritma dasar seperti Quick Sort, Binary Search, dan manipulasi *array*.
-* **[Mini-Project-Python](./):** Proyek-proyek kecil menggunakan Python (Kalkulator, Game Tebak Angka, Aplikasi Kasir Sederhana).
+* **[learn-python](git@gitlab.com:lintangwisesa26/python-itstep-jakarta-2026-b63.git)]:** Koleksi implementasi algoritma dasar seperti Quick Sort, Binary Search, dan manipulasi *array*.
+* **[Website-KOKOWA](https://github.com/Lubdaonly/KOKOWA-choco.git)](./):** Proyek kecil build website Chocolate Store (Kalkulator, Game Tebak Angka, Aplikasi Kasir Sederhana).
 
 ---
